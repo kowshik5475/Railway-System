@@ -1,0 +1,13 @@
+body{margin:0;font-family:Arial;background:#0f172a;color:#fff}
+nav{display:flex;justify-content:space-between;padding:15px 30px;background:#111827}
+nav a{color:#fff;text-decoration:none}
+.container{padding:20px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:20px}
+.card,.glass{background:rgba(255,255,255,.12);backdrop-filter:blur(12px);border-radius:16px;padding:20px;margin:20px 0;box-shadow:0 8px 20px rgba(0,0,0,.3)}
+.card p{font-size:28px;color:#38bdf8}
+input,select,button{padding:10px;margin:8px;border-radius:8px;border:none}
+button{background:#2563eb;color:#fff;cursor:pointer}
+table{width:100%;border-collapse:collapse}
+th,td{padding:10px;border-bottom:1px solid #475569}
+.bar{background:#334155;height:18px;border-radius:10px;overflow:hidden}
+.bar div{height:100%;background:#38bdf8}

@@ -1,0 +1,1 @@
+function book(){document.getElementById('msg').innerText='✅ Demo Booking Successful! (Frontend only)';}

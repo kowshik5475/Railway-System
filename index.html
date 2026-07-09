@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html><head><meta charset="UTF-8"><title>Railway Dashboard</title>
+<link rel="stylesheet" href="css/style.css"></head>
+<body>
+<nav><h2>🚆 Railway System Database</h2><a href="admin.html">Admin</a></nav>
+<div class="container">
+<div class="cards">
+<div class="card"><h3>Trains</h3><p>125</p></div>
+<div class="card"><h3>Passengers</h3><p>530</p></div>
+<div class="card"><h3>Tickets</h3><p>980</p></div>
+<div class="card"><h3>Cancelled</h3><p>45</p></div>
+</div>
+<section class="glass">
+<h2>Search Train</h2>
+<input placeholder="From"><input placeholder="To"><input type="date">
+<button>Search</button>
+</section>
+<section class="glass">
+<h2>Available Trains</h2>
+<table><tr><th>Train</th><th>Source</th><th>Destination</th><th>Seats</th></tr>
+<tr><td>Vande Bharat</td><td>Vijayawada</td><td>Hyderabad</td><td>34</td></tr>
+<tr><td>Shatabdi</td><td>Chennai</td><td>Bengaluru</td><td>22</td></tr>
+</table>
+</section>
+<section class="glass">
+<h2>Book Ticket</h2>
+<input placeholder="Passenger Name">
+<input placeholder="Phone">
+<select><option>Vande Bharat</option><option>Shatabdi</option></select>
+<input placeholder="Seat No">
+<button onclick="book()">Book Ticket</button>
+<p id="msg"></p>
+</section>
+</div>
+<script src="js/script.js"></script>
+</body></html>
